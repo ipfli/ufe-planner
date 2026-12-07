@@ -1,7 +1,7 @@
 {
   "name": "UFE Academic Planner",
   "short_name": "UFE Planner",
-  "description": "Calendar, deadlines, UFE timetable, courses, reminders and a focus timer for UFE students.",
+  "description": "Timetable, deadlines, Moodle reminders, a focus timer, points, streaks and a character you level up, made for UFE students.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

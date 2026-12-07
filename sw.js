@@ -1,7 +1,7 @@
 /* UFE Planner service worker: lets the app open offline and shows notifications.
-   Change CACHE to a new name (e.g. 'ufe-planner-v4') whenever you upload a new version. */
-const CACHE = 'ufe-planner-v3';
-const SHELL = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png'];
+   Change CACHE to a new name (e.g. 'ufe-planner-v8') whenever you upload a new version. */
+const CACHE = 'ufe-planner-v7';
+const SHELL = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'icon.svg', 'favicon-48.png', 'icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)));
